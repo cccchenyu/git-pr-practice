@@ -1,1 +1,1 @@
-max_upload-mb=20
+max_upload_mb=50
